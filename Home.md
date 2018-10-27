@@ -15,8 +15,12 @@ If you have a fixed device you can use `mucassdp` and `mucascpd` for one time to
 # References
 I have taken many code and ideas from the communitiy. Many thanks to this people and institutions:  
 [1] Ferry Boender: [Exploring UPnP with Python](https://www.electricmonk.nl/log/2016/07/05/exploring-upnp-with-python/)  
-[2] Python community: [Python 3.5.5 documentation](https://docs.python.org/3.5/)  
-[3] Yeray Diaz: [What the mock? — A cheatsheet for mocking in Python](https://medium.com/@yeraydiazdiaz/what-the-mock-cheatsheet-mocking-in-python-6a71db997832)  
-[4] Mike Lin: [Python Mocking 101: Fake It Before You Make It](https://blog.fugue.co/2016-02-11-python-mocking-101.html)  
-[5] Chase Seibert: [Python Mock Cookbook](https://chase-seibert.github.io/blog/2015/06/25/python-mocking-cookbook.html)  
-[6] fuzzyman: [Mocking out methods on any instance of a python class](https://stackoverflow.com/a/5044894/5014688)
+[2] UPnP Forum: [UPnP Device Architecture 1.0](http://www.upnp.org/specs/arch/upnp-arch-devicearchitecture-v1.0.pdf)  
+[3] Python community: [Python 3.5.5 documentation](https://docs.python.org/3.5/)  
+mocking:  
+[4] Yeray Diaz: [What the mock? — A cheatsheet for mocking in Python](https://medium.com/@yeraydiazdiaz/what-the-mock-cheatsheet-mocking-in-python-6a71db997832)  
+[5] Mike Lin: [Python Mocking 101: Fake It Before You Make It](https://blog.fugue.co/2016-02-11-python-mocking-101.html)  
+[6] Chase Seibert: [Python Mock Cookbook](https://chase-seibert.github.io/blog/2015/06/25/python-mocking-cookbook.html)  
+[7] fuzzyman: [Mocking out methods on any instance of a python class](https://stackoverflow.com/a/5044894/5014688)  
+[8] Matt Pease: [Python Mocking, You Are A Tricksy Beast](https://medium.com/python-pandemonium/python-mocking-you-are-a-tricksy-beast-6c4a1f8d19b2)  
+[9] Brian: [Getting Started with Python Mock](https://myadventuresincoding.wordpress.com/2011/02/26/python-python-mock-cheat-sheet)
