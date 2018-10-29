@@ -23,4 +23,4 @@ mocking:
 [6] Chase Seibert: [Python Mock Cookbook](https://chase-seibert.github.io/blog/2015/06/25/python-mocking-cookbook.html)  
 [7] fuzzyman: [Mocking out methods on any instance of a python class](https://stackoverflow.com/a/5044894/5014688)  
 [8] Matt Pease: [Python Mocking, You Are A Tricksy Beast](https://medium.com/python-pandemonium/python-mocking-you-are-a-tricksy-beast-6c4a1f8d19b2)  
-[9] Brian: [Getting Started with Python Mock](https://myadventuresincoding.wordpress.com/2011/02/26/python-python-mock-cheat-sheet)
+[9] Naftuli Kay: [An Introduction to Mocking in Python](https://www.toptal.com/python/an-introduction-to-mocking-in-python)
