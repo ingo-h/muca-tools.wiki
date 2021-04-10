@@ -27,4 +27,5 @@ Mike Lin: [Python Mocking 101: Fake It Before You Make It](https://blog.fugue.co
 Chase Seibert: [Python Mock Cookbook](https://chase-seibert.github.io/blog/2015/06/25/python-mocking-cookbook.html)  
 fuzzyman: [Mocking out methods on any instance of a python class](https://stackoverflow.com/a/5044894/5014688)  
  Matt Pease: [Python Mocking, You Are A Tricksy Beast](https://medium.com/python-pandemonium/python-mocking-you-are-a-tricksy-beast-6c4a1f8d19b2)  
- Naftuli Kay: [An Introduction to Mocking in Python](https://www.toptal.com/python/an-introduction-to-mocking-in-python)
+ Naftuli Kay: [An Introduction to Mocking in Python](https://www.toptal.com/python/an-introduction-to-mocking-in-python)  
+Udacity: [Git Commit Message Style Guide](https://udacity.github.io/git-styleguide/)
